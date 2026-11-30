@@ -1,12 +1,12 @@
 {
- "date": "2026-11-30",
- "updated": "2026-11-30T20:28+09:00",
+ "date": "2026-12-01",
+ "updated": "2026-12-01T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１１月３０日　Voicy相談室⑤友達に「利用される」ならそれは友達ではない",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12985352548.html",
-    "date": "2026-11-30T07:00:00+09:00"
+    "title": "１２月１日　１年間使う手帳は「開きたくなるか」で選ぶ",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12985352602.html",
+    "date": "2026-12-01T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,7 +17,14 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [],
+  "items": [
+   {
+    "title": "今週のお便り",
+    "url": "https://michiyospiritualcounsellor.substack.com/",
+    "date": "2026-12-01T08:00+09:00",
+    "by_rule": true
+   }
+  ],
   "week": {
    "title": "連載 第20回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -37,30 +44,17 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-11-30T20:28+09:00",
+  "checked": "2026-12-01T07:16+09:00",
   "limit": 30000,
-  "used": 6653,
+  "used": 0,
   "history": {
-   "2026-11-17": 3638,
-   "2026-11-18": 4056,
-   "2026-11-19": 4266,
-   "2026-11-20": 4478,
-   "2026-11-21": 4690,
-   "2026-11-22": 4904,
-   "2026-11-23": 5119,
-   "2026-11-24": 5334,
-   "2026-11-25": 5551,
-   "2026-11-26": 5768,
-   "2026-11-27": 5988,
-   "2026-11-28": 6208,
-   "2026-11-29": 6429,
-   "2026-11-30": 6653
+   "2026-12-01": 0
   },
-  "remaining": 23347,
-  "daily_est": 219.1,
-  "days_left": 1,
-  "need_est": 0,
+  "remaining": 30000,
+  "daily_est": null,
+  "days_left": 31,
+  "need_est": null,
   "status": "ok",
-  "message": "LINE残り 23,347通 / 30,000通(使用 6,653)。1日約219通×あと0回≒0通必要 → 足りる見込み"
+  "message": "LINE残り 30,000通 / 30,000通(使用 0)。消費ペースはまだ計算できません(記録が1日分)"
  }
 }
