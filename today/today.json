@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
- "updated": "2026-12-02T04:06+09:00",
+ "date": "2026-12-02",
+ "updated": "2026-12-02T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月１日　１年間使う手帳は「開きたくなるか」で選ぶ",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12985352602.html",
-    "date": "2026-12-01T07:00:00+09:00"
+    "title": "１２月２日　イルミネーションの灯りで「忙しい時間」を止めてみる",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12985352654.html",
+    "date": "2026-12-02T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "今週のお便り",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-01T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第20回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -44,7 +37,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-02T04:07+09:00",
+  "checked": "2026-12-02T07:16+09:00",
   "limit": 30000,
   "used": 224,
   "history": {
@@ -56,6 +49,6 @@
   "days_left": 30,
   "need_est": 0,
   "status": "ok",
-  "message": "LINE残り 29,776通 / 30,000通(使用 224)。1日約0通×あと30回≒0通必要 → 足りる見込み"
+  "message": "LINE残り 29,776通 / 30,000通(使用 224)。1日約0通×あと29回≒0通必要 → 足りる見込み"
  }
 }
