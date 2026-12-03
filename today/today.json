@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "2026-12-04T06:28+09:00",
+ "updated": "2026-12-04T06:35+09:00",
  "blog": {
   "items": [
    {
@@ -26,7 +26,17 @@
  },
  "youtube": {
   "videos": [],
-  "live": [],
+  "live": [
+   {
+    "id": "hYb2wPHAPFE",
+    "title": "２０２６年１２月６日YouTubeライブ！スピリチュアルカウンセラーみちよ",
+    "url": "https://www.youtube.com/watch?v=hYb2wPHAPFE",
+    "published": "2026-12-03T11:27:22+09:00",
+    "kind": "live_upcoming",
+    "start": "2026-12-06T15:00:00+09:00",
+    "length": 0
+   }
+  ],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
  "notified_live": [
@@ -38,7 +48,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-04T06:29+09:00",
+  "checked": "2026-12-04T06:36+09:00",
   "limit": 30000,
   "used": 899,
   "history": {
