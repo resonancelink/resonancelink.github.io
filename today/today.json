@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "2026-12-03T07:16+09:00",
+ "updated": "2026-12-04T03:03+09:00",
  "blog": {
   "items": [
    {
@@ -26,30 +26,42 @@
  },
  "youtube": {
   "videos": [],
-  "live": [],
+  "live": [
+   {
+    "id": "hYb2wPHAPFE",
+    "title": "２０２６年１２月６日YouTubeライブ！スピリチュアルカウンセラーみちよ",
+    "url": "https://www.youtube.com/watch?v=hYb2wPHAPFE",
+    "published": "2026-12-03T11:27:22+09:00",
+    "kind": "live_upcoming",
+    "start": "2026-12-06T15:00:00+09:00",
+    "length": 0
+   }
+  ],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
  "notified_live": [
   "POOG40payE8",
   "RWHCvUCjy9o",
   "a2PEMhK6j-g",
+  "hYb2wPHAPFE",
   "vkufFGzbBj4",
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-03T07:16+09:00",
+  "checked": "2026-12-04T03:03+09:00",
   "limit": 30000,
-  "used": 448,
+  "used": 673,
   "history": {
    "2026-12-01": 224,
    "2026-12-02": 224,
-   "2026-12-03": 448
+   "2026-12-03": 448,
+   "2026-12-04": 673
   },
-  "remaining": 29552,
-  "daily_est": 112.0,
-  "days_left": 29,
-  "need_est": 3136,
+  "remaining": 29327,
+  "daily_est": 149.7,
+  "days_left": 28,
+  "need_est": 4192,
   "status": "ok",
-  "message": "LINE残り 29,552通 / 30,000通(使用 448)。1日約112通×あと28回≒3,136通必要 → 足りる見込み"
+  "message": "LINE残り 29,327通 / 30,000通(使用 673)。1日約150通×あと28回≒4,192通必要 → 足りる見込み"
  }
 }
