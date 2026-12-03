@@ -1,12 +1,12 @@
 {
- "date": "2026-12-03",
- "updated": "2026-12-04T06:35+09:00",
+ "date": "2026-12-04",
+ "updated": "2026-12-04T06:48+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月３日　結果を早く出したくて待つのが苦手な人へ",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12985352710.html",
-    "date": "2026-12-03T07:00:00+09:00"
+    "title": "１２月４日　寝ても寝ても眠い時は、変化の時期",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986012126.html",
+    "date": "2026-12-04T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -48,7 +48,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-04T06:36+09:00",
+  "checked": "2026-12-04T07:01+09:00",
   "limit": 30000,
   "used": 899,
   "history": {
@@ -60,8 +60,8 @@
   "remaining": 29101,
   "daily_est": 225.0,
   "days_left": 28,
-  "need_est": 6300,
+  "need_est": 6075,
   "status": "ok",
-  "message": "LINE残り 29,101通 / 30,000通(使用 899)。1日約225通×あと28回≒6,300通必要 → 足りる見込み"
+  "message": "LINE残り 29,101通 / 30,000通(使用 899)。1日約225通×あと27回≒6,075通必要 → 足りる見込み"
  }
 }
