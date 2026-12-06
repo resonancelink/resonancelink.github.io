@@ -1,12 +1,12 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-07T04:14+09:00",
+ "date": "2026-12-07",
+ "updated": "2026-12-07T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１2月６日　年末に無理に頑張って「終わらそう」としなくていい",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986012971.html",
-    "date": "2026-12-06T07:00:00+09:00"
+    "title": "１２月7日　Voicy相談室⑥「もう頑張りたくない」と思う時に知ってほしいこと",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986013019.html",
+    "date": "2026-12-07T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -25,7 +25,17 @@
   }
  },
  "youtube": {
-  "videos": [],
+  "videos": [
+   {
+    "id": "hYb2wPHAPFE",
+    "title": "２０２６年１２月６日YouTubeライブ！スピリチュアルカウンセラーみちよ",
+    "url": "https://www.youtube.com/watch?v=hYb2wPHAPFE",
+    "published": "2026-12-06T16:12:55+09:00",
+    "kind": "video",
+    "start": null,
+    "length": null
+   }
+  ],
   "live": [],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
@@ -38,7 +48,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-07T04:14+09:00",
+  "checked": "2026-12-07T07:16+09:00",
   "limit": 30000,
   "used": 1577,
   "history": {
@@ -53,8 +63,8 @@
   "remaining": 28423,
   "daily_est": 225.5,
   "days_left": 25,
-  "need_est": 5638,
+  "need_est": 5412,
   "status": "ok",
-  "message": "LINE残り 28,423通 / 30,000通(使用 1,577)。1日約226通×あと25回≒5,638通必要 → 足りる見込み"
+  "message": "LINE残り 28,423通 / 30,000通(使用 1,577)。1日約226通×あと24回≒5,412通必要 → 足りる見込み"
  }
 }
