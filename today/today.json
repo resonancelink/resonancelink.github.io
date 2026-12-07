@@ -1,12 +1,12 @@
 {
- "date": "2026-12-07",
- "updated": "2026-12-07T20:26+09:00",
+ "date": "2026-12-08",
+ "updated": "2026-12-08T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月7日　Voicy相談室⑥「もう頑張りたくない」と思う時に知ってほしいこと",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986013019.html",
-    "date": "2026-12-07T07:00:00+09:00"
+    "title": "１２月８日　話を聞いてほしい時",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986013102.html",
+    "date": "2026-12-08T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,7 +17,14 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [],
+  "items": [
+   {
+    "title": "今週のお便り",
+    "url": "https://michiyospiritualcounsellor.substack.com/",
+    "date": "2026-12-08T08:00+09:00",
+    "by_rule": true
+   }
+  ],
   "week": {
    "title": "連載 第21回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -25,17 +32,7 @@
   }
  },
  "youtube": {
-  "videos": [
-   {
-    "id": "hYb2wPHAPFE",
-    "title": "２０２６年１２月６日YouTubeライブ！スピリチュアルカウンセラーみちよ",
-    "url": "https://www.youtube.com/watch?v=hYb2wPHAPFE",
-    "published": "2026-12-06T16:12:55+09:00",
-    "kind": "video",
-    "start": null,
-    "length": null
-   }
-  ],
+  "videos": [],
   "live": [],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
@@ -48,7 +45,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-07T20:26+09:00",
+  "checked": "2026-12-08T07:16+09:00",
   "limit": 30000,
   "used": 1804,
   "history": {
@@ -58,13 +55,14 @@
    "2026-12-04": 1125,
    "2026-12-05": 1351,
    "2026-12-06": 1577,
-   "2026-12-07": 1804
+   "2026-12-07": 1804,
+   "2026-12-08": 1804
   },
   "remaining": 28196,
-  "daily_est": 263.3,
-  "days_left": 25,
-  "need_est": 6319,
+  "daily_est": 225.7,
+  "days_left": 24,
+  "need_est": 5191,
   "status": "ok",
-  "message": "LINE残り 28,196通 / 30,000通(使用 1,804)。1日約263通×あと24回≒6,319通必要 → 足りる見込み"
+  "message": "LINE残り 28,196通 / 30,000通(使用 1,804)。1日約226通×あと23回≒5,191通必要 → 足りる見込み"
  }
 }
