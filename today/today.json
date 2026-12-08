@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
- "updated": "2026-12-08T22:05+09:00",
+ "date": "2026-12-09",
+ "updated": "2026-12-09T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月８日　話を聞いてほしい時",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986013102.html",
-    "date": "2026-12-08T07:00:00+09:00"
+    "title": "１２月９日　肩から力が抜けないのは「背負っているもの」があるから",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12983971039.html",
+    "date": "2026-12-09T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "今週のお便り",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-08T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第21回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -45,7 +38,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-08T22:06+09:00",
+  "checked": "2026-12-09T07:16+09:00",
   "limit": 30000,
   "used": 2035,
   "history": {
@@ -56,13 +49,14 @@
    "2026-12-05": 1351,
    "2026-12-06": 1577,
    "2026-12-07": 1804,
-   "2026-12-08": 2035
+   "2026-12-08": 2035,
+   "2026-12-09": 2035
   },
   "remaining": 27965,
   "daily_est": 258.7,
-  "days_left": 24,
-  "need_est": 5950,
+  "days_left": 23,
+  "need_est": 5691,
   "status": "ok",
-  "message": "LINE残り 27,965通 / 30,000通(使用 2,035)。1日約259通×あと23回≒5,950通必要 → 足りる見込み"
+  "message": "LINE残り 27,965通 / 30,000通(使用 2,035)。1日約259通×あと22回≒5,691通必要 → 足りる見込み"
  }
 }
