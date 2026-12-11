@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11",
- "updated": "2026-12-11T20:58+09:00",
+ "date": "2026-12-12",
+ "updated": "2026-12-12T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月１１日　世界一簡単な波動の整え方",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986818207.html",
-    "date": "2026-12-11T07:00:00+09:00"
+    "title": "１２月１２日　つい自分を「後回し」にしてしまう人へ",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986818286.html",
+    "date": "2026-12-12T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,11 +17,18 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [],
+  "items": [
+   {
+    "title": "連載 第22回『AIに悩みを話せる時代に、それでも自分と対話する理由』",
+    "url": "https://michiyospiritualcounsellor.substack.com/",
+    "date": "2026-12-12T08:00+09:00",
+    "by_rule": true
+   }
+  ],
   "week": {
-   "title": "連載 第21回",
+   "title": "連載 第22回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
-   "date": "2026-12-05"
+   "date": "2026-12-12"
   }
  },
  "youtube": {
@@ -38,7 +45,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-11T20:59+09:00",
+  "checked": "2026-12-12T07:16+09:00",
   "limit": 30000,
   "used": 2731,
   "history": {
@@ -52,13 +59,14 @@
    "2026-12-08": 2035,
    "2026-12-09": 2267,
    "2026-12-10": 2499,
-   "2026-12-11": 2731
+   "2026-12-11": 2731,
+   "2026-12-12": 2731
   },
   "remaining": 27269,
-  "daily_est": 229.4,
-  "days_left": 21,
-  "need_est": 4588,
+  "daily_est": 197.1,
+  "days_left": 20,
+  "need_est": 3745,
   "status": "ok",
-  "message": "LINE残り 27,269通 / 30,000通(使用 2,731)。1日約229通×あと20回≒4,588通必要 → 足りる見込み"
+  "message": "LINE残り 27,269通 / 30,000通(使用 2,731)。1日約197通×あと19回≒3,745通必要 → 足りる見込み"
  }
 }
