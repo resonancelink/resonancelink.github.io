@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
- "updated": "2026-12-16T01:38+09:00",
+ "date": "2026-12-16",
+ "updated": "2026-12-16T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月１５日　目が疲れる時は見たくないものがあるかもしれない",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986818515.html",
-    "date": "2026-12-15T07:00:00+09:00"
+    "title": "１２月１６日　お金が欲しいではなくお金を得て何をしたいかを先にする",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12986818589.html",
+    "date": "2026-12-16T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "今週のお便り",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-15T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第22回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -45,7 +38,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-16T01:38+09:00",
+  "checked": "2026-12-16T07:16+09:00",
   "limit": 30000,
   "used": 3685,
   "history": {
@@ -67,8 +60,8 @@
   "remaining": 26315,
   "daily_est": 202.6,
   "days_left": 16,
-  "need_est": 3242,
+  "need_est": 3039,
   "status": "ok",
-  "message": "LINE残り 26,315通 / 30,000通(使用 3,685)。1日約203通×あと16回≒3,242通必要 → 足りる見込み"
+  "message": "LINE残り 26,315通 / 30,000通(使用 3,685)。1日約203通×あと15回≒3,039通必要 → 足りる見込み"
  }
 }
