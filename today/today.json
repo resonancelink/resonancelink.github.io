@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-19T06:05+09:00",
+ "date": "2026-12-19",
+ "updated": "2026-12-19T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月１８日　パンチくんの死を飼育員さんのせいにすることをパンチくんは望んでいない",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418745.html",
-    "date": "2026-12-18T07:00:00+09:00"
+    "title": "１２月１９日　小さな「なんか違う」はハートからのお知らせ",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418756.html",
+    "date": "2026-12-19T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,11 +17,18 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [],
+  "items": [
+   {
+    "title": "連載 第23回『AIに悩みを話せる時代に、それでも自分と対話する理由』",
+    "url": "https://michiyospiritualcounsellor.substack.com/",
+    "date": "2026-12-19T08:00+09:00",
+    "by_rule": true
+   }
+  ],
   "week": {
-   "title": "連載 第22回",
+   "title": "連載 第23回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
-   "date": "2026-12-12"
+   "date": "2026-12-19"
   }
  },
  "youtube": {
@@ -38,7 +45,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-19T06:05+09:00",
+  "checked": "2026-12-19T07:16+09:00",
   "limit": 30000,
   "used": 4417,
   "history": {
@@ -60,8 +67,8 @@
   "remaining": 25583,
   "daily_est": 207.4,
   "days_left": 13,
-  "need_est": 2696,
+  "need_est": 2489,
   "status": "ok",
-  "message": "LINE残り 25,583通 / 30,000通(使用 4,417)。1日約207通×あと13回≒2,696通必要 → 足りる見込み"
+  "message": "LINE残り 25,583通 / 30,000通(使用 4,417)。1日約207通×あと12回≒2,489通必要 → 足りる見込み"
  }
 }
