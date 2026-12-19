@@ -1,12 +1,12 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-20T05:13+09:00",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月１９日　小さな「なんか違う」はハートからのお知らせ",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418756.html",
-    "date": "2026-12-19T07:00:00+09:00"
+    "title": "１２月２０日　寒さの中「冬ならでは」を見つけると気分が上がる",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418780.html",
+    "date": "2026-12-20T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "連載 第23回『AIに悩みを話せる時代に、それでも自分と対話する理由』",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-19T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第23回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -45,7 +38,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-20T05:13+09:00",
+  "checked": "2026-12-20T07:16+09:00",
   "limit": 30000,
   "used": 4662,
   "history": {
@@ -67,8 +60,8 @@
   "remaining": 25338,
   "daily_est": 208.6,
   "days_left": 12,
-  "need_est": 2503,
+  "need_est": 2295,
   "status": "ok",
-  "message": "LINE残り 25,338通 / 30,000通(使用 4,662)。1日約209通×あと12回≒2,503通必要 → 足りる見込み"
+  "message": "LINE残り 25,338通 / 30,000通(使用 4,662)。1日約209通×あと11回≒2,295通必要 → 足りる見込み"
  }
 }
