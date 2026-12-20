@@ -1,12 +1,12 @@
 {
- "date": "2026-12-20",
- "updated": "2026-12-21T04:59+09:00",
+ "date": "2026-12-21",
+ "updated": "2026-12-21T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２０日　寒さの中「冬ならでは」を見つけると気分が上がる",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418780.html",
-    "date": "2026-12-20T07:00:00+09:00"
+    "title": "１２月２１日　Voicy相談室⑧ パートナーに「分かってもらえない」と思う時に知ってほしいこと",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418803.html",
+    "date": "2026-12-21T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -38,7 +38,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-21T04:59+09:00",
+  "checked": "2026-12-21T07:17+09:00",
   "limit": 30000,
   "used": 4908,
   "history": {
@@ -60,8 +60,8 @@
   "remaining": 25092,
   "daily_est": 209.3,
   "days_left": 11,
-  "need_est": 2302,
+  "need_est": 2093,
   "status": "ok",
-  "message": "LINE残り 25,092通 / 30,000通(使用 4,908)。1日約209通×あと11回≒2,302通必要 → 足りる見込み"
+  "message": "LINE残り 25,092通 / 30,000通(使用 4,908)。1日約209通×あと10回≒2,093通必要 → 足りる見込み"
  }
 }
