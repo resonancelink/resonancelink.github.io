@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
- "updated": "2026-12-23T04:13+09:00",
+ "date": "2026-12-23",
+ "updated": "2026-12-23T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２２日　冬至に思う、変化は「実感」より先に始まっている",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418819.html",
-    "date": "2026-12-22T07:00:00+09:00"
+    "title": "１２月２３日　憧れの人はあなたの中にある「同じもの」を見せてくれる",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418848.html",
+    "date": "2026-12-23T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "今週のお便り",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-22T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第23回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -56,9 +49,9 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-23T04:13+09:00",
+  "checked": "2026-12-23T07:16+09:00",
   "limit": 30000,
-  "used": 5403,
+  "used": 5652,
   "history": {
    "2026-12-10": 2499,
    "2026-12-11": 2731,
@@ -73,13 +66,13 @@
    "2026-12-20": 4908,
    "2026-12-21": 5154,
    "2026-12-22": 5403,
-   "2026-12-23": 5403
+   "2026-12-23": 5652
   },
-  "remaining": 24597,
-  "daily_est": 210.9,
+  "remaining": 24348,
+  "daily_est": 246.4,
   "days_left": 9,
-  "need_est": 1898,
+  "need_est": 1971,
   "status": "ok",
-  "message": "LINE残り 24,597通 / 30,000通(使用 5,403)。1日約211通×あと9回≒1,898通必要 → 足りる見込み"
+  "message": "LINE残り 24,348通 / 30,000通(使用 5,652)。1日約246通×あと8回≒1,971通必要 → 足りる見込み"
  }
 }
