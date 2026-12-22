@@ -28,6 +28,16 @@ def ext_url(url):
         return url
     return url + ("&" if "?" in url else "?") + EXT
 WEEKDAYS = "月火水木金土日"
+# ライブのお知らせ(臨時の1通)を送ってよい時間帯(JST)。9:00〜20:59。
+# 夜や早朝に見つけた予約は送らずに残し(notified_live に入れない)、9時以降の見張り便で送る。
+# 朝の1通(morning)には関係しない。時間帯を変えるときは、この2つの数字だけ直す。
+LIVE_FROM_HOUR = 9
+LIVE_UNTIL_HOUR = 21
+
+
+def live_hours_ok(now=None):
+    now = now or datetime.now(JST)
+    return LIVE_FROM_HOUR <= now.hour < LIVE_UNTIL_HOUR
 
 
 def load(path, default):
@@ -141,6 +151,8 @@ def main():
         keys = [retry_key("live/" + v["id"]) for v in fresh]
         if not texts:
             print("[line] 新しい予定ライブはありません"); return 0
+        if not live_hours_ok():
+            print(f"[line] 新しい予定ライブ{len(texts)}件。いまは送る時間帯({LIVE_FROM_HOUR}時〜{LIVE_UNTIL_HOUR}時)の外なので、次の時間帯の便で送ります"); return 0
 
     sent_ids = []
     for i, text in enumerate(texts):

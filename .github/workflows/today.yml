@@ -2,6 +2,7 @@
 #
 #  朝の便  : today/today.json を今日の内容に更新 → コミット → LINEに朝の1通(broadcast)
 #  見張り便: YouTubeの予定ライブを見張り、新しい予約があれば LINEに1通(1ライブ1回・notified_live で管理)
+#            送るのは 9時〜21時 JST だけ。夜に見つけた予約は翌朝9時以降の便で送る(scripts/line_push.py の LIVE_FROM_HOUR / LIVE_UNTIL_HOUR)
 #
 #  ■ 届く仕組み(2026-10-12に作り直し。10/12朝、GitHubの6:50起動が丸ごと飛んで未配信になったため)
 #   1. 起動のきっかけを増やす: 6:50 / 7:10 / 7:25 / 7:45 / 8:05 JST と、毎時07分。GitHubの定時実行は遅れたり飛んだりする。
