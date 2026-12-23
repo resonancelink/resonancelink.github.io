@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
- "updated": "2026-12-24T06:16+09:00",
+ "date": "2026-12-24",
+ "updated": "2026-12-24T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２３日　憧れの人はあなたの中にある「同じもの」を見せてくれる",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418848.html",
-    "date": "2026-12-23T07:00:00+09:00"
+    "title": "１２月２４日　「来年こそ」と思ったことは、今日ひとつだけ調べてみる",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12987418865.html",
+    "date": "2026-12-24T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -49,7 +49,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-24T06:16+09:00",
+  "checked": "2026-12-24T07:16+09:00",
   "limit": 30000,
   "used": 5901,
   "history": {
@@ -71,8 +71,8 @@
   "remaining": 24099,
   "daily_est": 247.1,
   "days_left": 8,
-  "need_est": 1977,
+  "need_est": 1730,
   "status": "ok",
-  "message": "LINE残り 24,099通 / 30,000通(使用 5,901)。1日約247通×あと8回≒1,977通必要 → 足りる見込み"
+  "message": "LINE残り 24,099通 / 30,000通(使用 5,901)。1日約247通×あと7回≒1,730通必要 → 足りる見込み"
  }
 }
