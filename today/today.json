@@ -1,17 +1,12 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-26T02:40+09:00",
+ "date": "2026-12-26",
+ "updated": "2026-12-26T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２５日　クリスマスは「ラスト・クリスマス」とジョージ・マイケルを思い出す日",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094161.html",
-    "date": "2026-12-25T07:00:00+09:00"
-   },
-   {
-    "title": "今からクリスマスヒーリング始めます【４：１０終了しました】",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988442427.html",
-    "date": "2026-12-25T04:13:49+09:00"
+    "title": "１２月２６日　ザ・シークレット～引き寄せはただの「ポジティブシンキング」ではない",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094204.html",
+    "date": "2026-12-26T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -22,11 +17,18 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [],
+  "items": [
+   {
+    "title": "連載 第24回『AIに悩みを話せる時代に、それでも自分と対話する理由』",
+    "url": "https://michiyospiritualcounsellor.substack.com/",
+    "date": "2026-12-26T08:00+09:00",
+    "by_rule": true
+   }
+  ],
   "week": {
-   "title": "連載 第23回",
+   "title": "連載 第24回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
-   "date": "2026-12-19"
+   "date": "2026-12-26"
   }
  },
  "youtube": {
@@ -54,7 +56,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-26T02:40+09:00",
+  "checked": "2026-12-26T07:16+09:00",
   "limit": 30000,
   "used": 6401,
   "history": {
@@ -76,8 +78,8 @@
   "remaining": 23599,
   "daily_est": 248.4,
   "days_left": 6,
-  "need_est": 1490,
+  "need_est": 1242,
   "status": "ok",
-  "message": "LINE残り 23,599通 / 30,000通(使用 6,401)。1日約248通×あと6回≒1,490通必要 → 足りる見込み"
+  "message": "LINE残り 23,599通 / 30,000通(使用 6,401)。1日約248通×あと5回≒1,242通必要 → 足りる見込み"
  }
 }
