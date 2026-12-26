@@ -1,12 +1,12 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-27T05:48+09:00",
+ "date": "2026-12-27",
+ "updated": "2026-12-27T07:15+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２６日　ザ・シークレット～引き寄せはただの「ポジティブシンキング」ではない",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094204.html",
-    "date": "2026-12-26T07:00:00+09:00"
+    "title": "１２月２７日　沢山泣いたからこそ笑顔でいられる幸せを感じる",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094269.html",
+    "date": "2026-12-27T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -17,14 +17,7 @@
   "note": "毎朝7時更新"
  },
  "substack": {
-  "items": [
-   {
-    "title": "連載 第24回『AIに悩みを話せる時代に、それでも自分と対話する理由』",
-    "url": "https://michiyospiritualcounsellor.substack.com/",
-    "date": "2026-12-26T08:00+09:00",
-    "by_rule": true
-   }
-  ],
+  "items": [],
   "week": {
    "title": "連載 第24回",
    "url": "https://michiyospiritualcounsellor.substack.com/",
@@ -33,7 +26,17 @@
  },
  "youtube": {
   "videos": [],
-  "live": [],
+  "live": [
+   {
+    "id": "LMtdnm2ivYE",
+    "title": "２０２６年１２月２７日YouTubeライブ！スピリチュアルカウンセラーみちよ",
+    "url": "https://www.youtube.com/watch?v=LMtdnm2ivYE",
+    "published": "2026-12-22T23:04:42+09:00",
+    "kind": "live_upcoming",
+    "start": "2026-12-27T15:00:00+09:00",
+    "length": 0
+   }
+  ],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
  "notified_live": [
@@ -46,7 +49,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-27T05:49+09:00",
+  "checked": "2026-12-27T07:16+09:00",
   "limit": 30000,
   "used": 6652,
   "history": {
@@ -68,8 +71,8 @@
   "remaining": 23348,
   "daily_est": 249.1,
   "days_left": 5,
-  "need_est": 1246,
+  "need_est": 996,
   "status": "ok",
-  "message": "LINE残り 23,348通 / 30,000通(使用 6,652)。1日約249通×あと5回≒1,246通必要 → 足りる見込み"
+  "message": "LINE残り 23,348通 / 30,000通(使用 6,652)。1日約249通×あと4回≒996通必要 → 足りる見込み"
  }
 }
