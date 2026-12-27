@@ -1,12 +1,12 @@
 {
- "date": "2026-12-27",
- "updated": "2026-12-28T04:39+09:00",
+ "date": "2026-12-28",
+ "updated": "2026-12-28T07:16+09:00",
  "blog": {
   "items": [
    {
-    "title": "１２月２７日　沢山泣いたからこそ笑顔でいられる幸せを感じる",
-    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094269.html",
-    "date": "2026-12-27T07:00:00+09:00"
+    "title": "１２月２８日　名前には、あなたの”合言葉”が込められていることがある",
+    "url": "https://ameblo.jp/michiyo-hikiyose/entry-12988094340.html",
+    "date": "2026-12-28T07:00:00+09:00"
    }
   ],
   "is_today": true,
@@ -25,7 +25,17 @@
   }
  },
  "youtube": {
-  "videos": [],
+  "videos": [
+   {
+    "id": "LMtdnm2ivYE",
+    "title": "２０２６年１２月２７日YouTubeライブ！スピリチュアルカウンセラーみちよ",
+    "url": "https://www.youtube.com/watch?v=LMtdnm2ivYE",
+    "published": "2026-12-27T16:19:37+09:00",
+    "kind": "video",
+    "start": null,
+    "length": null
+   }
+  ],
   "live": [],
   "channel": "https://www.youtube.com/channel/UCM4Cxu05XHKE7H530RbWuYA"
  },
@@ -39,7 +49,7 @@
   "wmEcwHhgx4g"
  ],
  "line_quota": {
-  "checked": "2026-12-28T04:40+09:00",
+  "checked": "2026-12-28T07:17+09:00",
   "limit": 30000,
   "used": 6904,
   "history": {
@@ -61,8 +71,8 @@
   "remaining": 23096,
   "daily_est": 250.0,
   "days_left": 4,
-  "need_est": 1000,
+  "need_est": 750,
   "status": "ok",
-  "message": "LINE残り 23,096通 / 30,000通(使用 6,904)。1日約250通×あと4回≒1,000通必要 → 足りる見込み"
+  "message": "LINE残り 23,096通 / 30,000通(使用 6,904)。1日約250通×あと3回≒750通必要 → 足りる見込み"
  }
 }
